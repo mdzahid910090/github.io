@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact Me</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0f0d0d;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+                /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #0f0f0f;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-size: 14px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 36px;
+        }
+
+        p.subtitle {
+            text-align: center;
+            max-width: 600px;
+            margin: 10px auto 40px;
+            font-size: 14px;
+            color: #cccccc;
+            line-height: 1.5;
+        }
+
+        /* Contact Cards */
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1a1a1a;
+            padding: 25px;
+            width: 260px;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            font-size: 18px;
+        }
+
+        .card p {
+            margin: 5px 0;
+            color: #d1d1d1;
+            font-size: 14px;
+        }
+
+        /* Form Section */
+        h2 {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 28px;
+        }
+
+        form {
+            max-width: 700px;
+            margin: 40px auto;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+            border: 1px solid #333;
+            background: #1a1a1a;
+            color: #fff;
+            font-size: 14px;
+        }
+
+        .row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .row input {
+            width: 50%;
+        }
+
+        button {
+            background: #e8b566;
+            padding: 12px 25px;
+            border: none;
+            color: #000;
+            font-weight: bold;
+            font-size: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+            display: block;
+            margin: 0 auto;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #d19d4e;
+        }
+    </style>
+</head>
+<body>
+    
+        <!-- Navigation -->
+    <nav>
+        <div class="logo"></div>
+
+        <ul>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+        </ul>
+
+        <div class="social">
+            <a href="#" style="margin-right:10px;">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </nav>
+
+    <h1>Contact Me</h1>
+   
+
+    <!-- Contact Cards -->
+    <div class="contact-container">
+        <div class="card">
+            <h3>Call Me</h3>
+            <p>+8801755165171</p>
+            <p>+8801897663218</p>
+        </div>
+
+        <div class="card">
+            <h3>E-mail</h3>
+            <p>mdzahid910090@gmail.com</p>
+            <p>zahidul.amberit@gmail.com</p>
+        </div>
+
+        <div class="card">
+            <h3>Location</h3>
+            <p>Ma Nursing Home, Zila sadar road</p>
+            <p>Tangail</p>
+        </div>
+    </div>
+
+    <!-- Form -->
+    <h2>Get In Touch</h2>
+
+    <form>
+        <div class="row">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+        </div>
+
+        <input type="text" placeholder="Subject">
+
+        <textarea rows="6" placeholder="Message"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</body>
+</html>

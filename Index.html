@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Simple Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0d0d0d;
+            color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Navigation Bar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #0f0f0f;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            padding: 100px 20px;
+        }
+
+        .profile img {
+            width: 330px;
+            height: 330px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .banner {
+            background: #0f0d0d;
+            padding: 40px 60px;
+            border-radius: 12px;
+            width: 500px;
+        }
+
+        .banner h2 {
+            font-size: 18px;
+            color: #cccccc;
+            margin-bottom: 10px;
+        }
+
+        .banner h1 {
+            font-size: 48px;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .banner p {
+            margin-top: 10px;
+            font-size: 20px;
+            color: #bbbbbb;
+        }
+    </style>
+</head>
+<body>
+
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo"></div>
+
+        <ul>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+            
+        </ul>
+
+        <div class="social">
+            <a href="#" style="margin-right:10px;">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="profile">
+            <img src="mypic.jpeg" alt="Profile Photo">
+        </div>
+
+        <div class="banner">
+            <h2>Hello, I'm</h2>
+            <h1>Zahidul Islam</h1>
+            <p>I am a Network Engineer</p>
+        </div>
+    </section>
+
+</body>
+</html>
